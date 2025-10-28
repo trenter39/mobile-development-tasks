@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Registration</string>
+    <string name="getstarted">Get started</string>
+    <string name="fullname">Your full name</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="confirmpassword">Confirm password</string>
+    <string name="signup">Sign up</string>
+</resources>

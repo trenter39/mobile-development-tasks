@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PangramList</string>
+    <string name="pangramlist">List of pangrams</string>
+    <string name="foxjumps">The quick brown fox jumps over the lazy dog!</string>
+    <string name="waltz">Waltz, bad nymph, for quick jigs vex.</string>
+    <string name="sphinx">Sphinx of black quartz, judge my vow.</string>
+    <string name="daftzebras">How vexingly quick daft zebras jump!</string>
+    <string name="dozenjugs">Pack my box with five dozen liquor jugs.</string>
+</resources>

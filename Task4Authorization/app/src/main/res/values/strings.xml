@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Authorization</string>
+    <string name="loginLabel">Welcome back!</string>
+    <string name="email">Email address</string>
+    <string name="emailHint">johndoe@gmail.com</string>
+    <string name="password">Password</string>
+    <string name="forgotPass">Forgot password?</string>
+    <string name="remember">Remember me</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register">Register</string>
+    <string name="signUpLabel">Don’t have an account? Sign up</string>
+    <string name="error_empty_fields">Please, fill out all the input fields!</string>
+    <string name="error_short_password">Password must contain at least 6 symbols!</string>
+    <string name="error_password_mismatch">Password don\'t match!</string>
+    <string name="success_login">Sign in is successful!</string>
+</resources>

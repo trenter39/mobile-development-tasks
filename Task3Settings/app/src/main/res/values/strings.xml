@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Settings</string>
+    <string name="settings">Settings</string>
+    <string name="feed">Feed</string>
+    <string name="recommendations">Personalized recommendations</string>
+    <string name="whatpeoplelike">Based on what people like</string>
+    <string name="whereilocate">Based on where I locate</string>
+    <string name="notifications">Notifications</string>
+    <string name="enablenotifications">Enable Notifications</string>
+    <string name="snoozeduration">Snooze duration:</string>
+    <string name="sevendays">7 days</string>
+    <string name="fourteendays">14 days</string>
+    <string name="thirtydays">30 days</string>
+    <string name="never">Never</string>
+    <string name="save">Save</string>
+</resources>
