@@ -19,7 +19,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
     private lateinit var player: View
     private lateinit var gameArea: FrameLayout
     private lateinit var tvScore: TextView
-    private lateinit var btnStart: Button
+    private lateinit var btnMain: Button
+    private lateinit var btnRestart: Button
     private lateinit var switchGravity: Switch
     private lateinit var target: View
 
@@ -28,6 +29,7 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
     private var score = 0
     private var isGameRunning = false
     private var isInsideTarget = false
+    private var isGameStarted = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -36,14 +38,29 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
         player = findViewById(R.id.player)
         gameArea = findViewById(R.id.gameArea)
         tvScore = findViewById(R.id.tvScore)
-        btnStart = findViewById(R.id.btnStart)
+        btnMain = findViewById(R.id.btnStart)
+        btnRestart = findViewById(R.id.btnRestart)
         switchGravity = findViewById(R.id.switchGravity)
         target = findViewById(R.id.target)
 
         sensorManager = getSystemService(Context.SENSOR_SERVICE) as SensorManager
         accelerometer = sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER)
 
-        btnStart.setOnClickListener { startGame() }
+        btnMain.setOnClickListener {
+            handleMainButtonClick()
+        }
+
+        btnRestart.setOnClickListener {
+            restartGame()
+        }
+    }
+
+    private fun handleMainButtonClick() {
+        when {
+            !isGameStarted -> startGame()
+            isGameRunning -> pauseGame()
+            else -> resumeGame()
+        }
     }
 
     private fun startGame() {
@@ -55,7 +72,12 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
         score = 0
         tvScore.text = "Score: $score"
         isGameRunning = true
+        isGameStarted = true
         isInsideTarget = false
+
+        btnMain.text = "Stop Game"
+        switchGravity.visibility = View.GONE
+        btnRestart.visibility = View.VISIBLE
         player.visibility = View.VISIBLE
 
         gameArea.post {
@@ -66,6 +88,45 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
             player.y = posY
 
             sensorManager.registerListener(this, accelerometer, SensorManager.SENSOR_DELAY_GAME)
+        }
+    }
+
+    private fun pauseGame() {
+        isGameRunning = false
+        sensorManager.unregisterListener(this)
+        btnMain.text = "Resume Game"
+    }
+
+    private fun resumeGame() {
+        isGameRunning = true
+        btnMain.text = "Stop Game"
+        accelerometer?.also {
+            sensorManager.registerListener(this, it, SensorManager.SENSOR_DELAY_GAME)
+        }
+    }
+
+    private fun restartGame() {
+        sensorManager.unregisterListener(this)
+        resetToInitialState()
+    }
+
+    private fun resetToInitialState() {
+        isGameRunning = false
+        isGameStarted = false
+        isInsideTarget = false
+        score = 0
+        tvScore.text = "Score: 0"
+
+        btnMain.text = "Start Game"
+        switchGravity.visibility = View.VISIBLE
+        btnRestart.visibility = View.GONE
+
+        gameArea.post {
+            posX = (gameArea.width - player.width) / 2f
+            posY = (gameArea.height - player.height) / 2f
+
+            player.x= posX
+            player.y = posY
         }
     }
 
