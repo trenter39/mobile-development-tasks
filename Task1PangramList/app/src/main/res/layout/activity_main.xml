@@ -25,15 +25,15 @@
             android:layout_height="wrap_content"
             android:padding="14dp"
             android:textSize="16sp"
-            android:textColor="@color/black"
+            android:textColor="#123524"
             android:text="@string/pangramlist"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:background="#dad2d2"
-            android:textColor="@android:color/black"
+            android:background="#5B9279"
+            android:textColor="@android:color/white"
             android:padding="14dp"
             android:text="@string/waltz" />
 
@@ -41,8 +41,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:background="#cbbdbf"
-            android:textColor="@android:color/black"
+            android:background="#EB5160"
+            android:textColor="@android:color/white"
             android:padding="14dp"
             android:text="@string/daftzebras" />
 
@@ -50,8 +50,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:background="#bba8ad"
-            android:textColor="@android:color/black"
+            android:background="#1481BA"
+            android:textColor="@android:color/white"
             android:padding="14dp"
             android:text="@string/sphinx" />
 
@@ -59,16 +59,16 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:background="#ab939e"
-            android:textColor="@android:color/black"
+            android:background="#513C2C"
+            android:textColor="@android:color/white"
             android:padding="14dp"
             android:text="@string/dozenjugs" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:background="#998090"
-            android:textColor="@android:color/black"
+            android:background="#071013"
+            android:textColor="@android:color/white"
             android:padding="14dp"
             android:text="@string/foxjumps" />
     </LinearLayout>

@@ -24,7 +24,7 @@
             android:text="Ball Motion Game"
             android:textSize="30sp"
             android:textStyle="bold"
-            android:textColor="#5D866C"
+            android:textColor="#112355"
             android:fontFamily="sans-serif-black"
             android:layout_marginTop="20dp"/>
 
@@ -34,8 +34,8 @@
             android:layout_height="wrap_content"
             android:text="Score: 0"
             android:textSize="28sp"
-            android:textColor="#C2A68C"
-            android:layout_marginTop="12dp"
+            android:textColor="#162D6E"
+            android:layout_marginTop="6dp"
             android:fontFamily="sans-serif-medium" />
     </LinearLayout>
 
@@ -74,13 +74,13 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Reverse Gravity"
-            android:textColor="#5D866C"
+            android:textColor="#162D6E"
             android:textSize="18sp"
             android:padding="12dp"
             android:fontFamily="sans-serif"
-            android:trackTint="#5D866C"
-            android:thumbTint="#C2A68C"
-            android:layout_marginBottom="12dp"/>
+            android:trackTint="#1A3786"
+            android:thumbTint="#162D6E"
+            android:layout_marginBottom="6dp"/>
 
         <Button
             android:id="@+id/btnRestart"
@@ -89,10 +89,10 @@
             android:text="Restart Game"
             android:textSize="18sp"
             android:fontFamily="sans-serif-medium"
-            android:backgroundTint="#E6D8C3"
-            android:textColor="#5D866C"
+            android:backgroundTint="#162D6E"
+            android:textColor="#FFF"
             android:elevation="6dp"
-            android:layout_marginBottom="12dp"
+            android:layout_marginBottom="6dp"
             android:visibility="gone"/>
         <Button
             android:id="@+id/btnStart"
@@ -101,8 +101,8 @@
             android:text="Start Game"
             android:textSize="18sp"
             android:fontFamily="sans-serif-medium"
-            android:backgroundTint="#5D866C"
-            android:textColor="#E6D8C3"
+            android:backgroundTint="#112355"
+            android:textColor="#FFF"
             android:elevation="6dp" />
 
     </LinearLayout>
